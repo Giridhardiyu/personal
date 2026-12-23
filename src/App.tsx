@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowDown, ArrowLeft, ArrowRight, Check, ChevronDown, Heart,
-  HeartHandshake, Image as ImageIcon, Mail, Music2, Play, Send,
+  HeartHandshake, Mail, Music2, Play, Send,
   Sparkles, Star, X
 } from "lucide-react";
 
